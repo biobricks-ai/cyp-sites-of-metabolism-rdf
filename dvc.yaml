@@ -1,0 +1,11 @@
+stages:
+  convert:
+    cmd: python stages/convert.py
+    deps:
+      - stages/convert.py
+      - .bb/dependencies.txt
+    outs:
+      - brick/cyp-sites-of-metabolism-rdf.nt
+    metrics:
+      - reports/source-coverage.json:
+          cache: false

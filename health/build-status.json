@@ -1,0 +1,18 @@
+{
+  "status": "validated",
+  "graph_integration": true,
+  "tests": {"passed": 3, "failed": 0},
+  "rdf": {"parser_valid": true, "triples": 44540},
+  "coverage": {
+    "source_rows": 2003,
+    "converted_records": 2003,
+    "unique_atom_annotations": 4163,
+    "ranked_atom_assertions": 4164,
+    "record_count_coverage": 1.0,
+    "atom_annotation_coverage": 1.0,
+    "identifier_coverage": 1.0,
+    "field_disposition_coverage": 1.0
+  },
+  "canonical_comparison": {"cyp450_compound_overlap": 348, "cyp450_pair_overlap": 868, "incremental_atom_evidence": true},
+  "n_hexane": {"rows": 2, "inchikey":"VLKZOEOYAKHREP-UHFFFAOYSA-N","cas":"110-54-3","pubchem_cid":8058}
+}

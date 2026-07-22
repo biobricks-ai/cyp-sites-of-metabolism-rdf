@@ -1,0 +1,22 @@
+{
+  "decision": "distinct-incremental-graph",
+  "license": "MIT license distributed at pinned ATTNSOM commit 26db3209858db7db5fd2bd28947a310ae79a8e7b; ATTNSOM paper is CC BY 4.0 and states that code and datasets are publicly available in that repository.",
+  "primary_reference": "Zaretzki, Matlock and Swamidass, J. Chem. Inf. Model. 2013, DOI 10.1021/ci400518g",
+  "provenance": "Expert/experimentally annotated site-of-metabolism benchmark compiled from a Merck set and published literature, redistributed in ATTNSOM per-isoform SDF files. Row-level citations are retained for all 2,003 records and DOI values for 979 records.",
+  "experimental_evidence": {
+    "positive_sites": "Primary, secondary and tertiary annotated metabolism sites are emitted as positive curated evidence.",
+    "unlisted_atoms": "not asserted negative",
+    "predictions": "ATTNSOM model outputs are not present in the source table and are not emitted."
+  },
+  "canonical_comparison": {
+    "canonical_graph": "cyp450-rdf",
+    "source_compounds": 679,
+    "overlapping_compounds": 348,
+    "source_compound_isoform_rows": 2003,
+    "overlapping_compound_isoform_pairs": 868,
+    "incremental_unique_atom_annotations": 4163,
+    "incremental_ranked_atom_assertions": 4164,
+    "rank_note": "One CYP1A2 atom for 5_methylchrysene is present in both the source secondary and tertiary lists; both source assertions are preserved rather than silently choosing one.",
+    "conclusion": "Canonical CYP450 contains substrate classifications but no atom-indexed site evidence; all 4,163 atom annotations are graph-incremental."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "@context": {"dcterms":"http://purl.org/dc/terms/","prov":"http://www.w3.org/ns/prov#","schema":"https://schema.org/"},
+  "@type": "schema:Dataset",
+  "dcterms:title": "CYP sites of metabolism RDF",
+  "dcterms:license": "https://opensource.org/license/mit",
+  "prov:wasDerivedFrom": {
+    "@id": "https://github.com/dmis-lab/ATTNSOM/tree/26db3209858db7db5fd2bd28947a310ae79a8e7b/cyp_dataset",
+    "dcterms:source": "https://doi.org/10.1021/ci400518g"
+  }
+}
